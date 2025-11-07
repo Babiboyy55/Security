@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz ATTT</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Quiz ATTT</h1>
+        </header>
+
+        <nav class="filter-nav">
+            <button class="filter-btn active" data-filter="all">TẤT CẢ</button>
+            <button class="filter-btn" data-filter="part1">PHẦN 1 (CÂU 1-33)</button>
+            <button class="filter-btn" data-filter="part2">PHẦN 2 (CÂU 34-66)</button>
+            <button class="filter-btn" data-filter="part3">PHẦN 3 (CÂU 67-100)</button>
+        </nav>
+
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Tìm kiếm câu hỏi...">
+        </div>
+
+        <div class="stats-container">
+            <div class="stat-item">
+                <span class="stat-label">Tổng số câu:</span>
+                <span class="stat-value" id="totalQuestions">100</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Đã hiển thị:</span>
+                <span class="stat-value" id="displayedQuestions">100</span>
+            </div>
+        </div>
+
+        <div id="quizContainer" class="quiz-container">
+            <!-- Questions will be loaded here by JavaScript -->
+        </div>
+
+        <div class="result-container" id="resultContainer">
+            <h2>Kết quả</h2>
+            <p>Số câu đúng: <span id="correctCount">0</span>/<span id="totalCount">0</span></p>
+            <p>Điểm: <span id="score">0</span>%</p>
+            <button class="btn-submit" onclick="resetQuiz()">Làm lại</button>
+        </div>
+
+        <div class="action-buttons">
+            <button class="btn-submit" onclick="submitQuiz()">Nộp bài</button>
+            <button class="btn-reset" onclick="resetQuiz()">Làm lại</button>
+        </div>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

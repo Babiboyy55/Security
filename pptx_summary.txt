@@ -1,0 +1,502 @@
+
+================================================================================
+FILE: AT-BM-TT_1.pptx
+================================================================================
+
+
+--- SLIDE 1 ---
+An toàn và Bảo mật thông tin
+Giảng viên: Nguyễn Kim Tuấn
+Khoa Hệ thống thông tin
+Trường CNTT Phenikaa – Đại học Phenikaa
+
+
+--- SLIDE 2 ---
+AN TOÀN VÀ BẢO MẬT THÔNG TIN CSE703004-1-1-25 (N04 & N06)
+Bài 1: Tổng quan về An toàn và Bảo mật thông tin
+Bài 2: Mô hình và chính sách Bảo mật thông tin
+Bài 3.1: Mật mã ứng dụng trong AT-BM thông tin (P1)
+Bài 3.2: Mật mã ứng dụng trong AT-BM thông tin (P2)
+Bài 4: Hàm băm và Chữ ký số
+Bài 5: Kiểm soát truy cập và Xác thực
+Bài 6: Đánh giá và Quản lý rủi ro bảo mật
+Bài 7: Xu hướng mới trong AT và BM thông tin
+Bài 8: Những vấn đề pháp lý liên quan đến ATTT
+
+
+--- SLIDE 3 ---
+BÀI 1: TỔNG QUAN VỀ AN TOÀN VÀ BẢO MẬT TT
+Một số khái niệm và Thuật ngữ liên quan
+Nguy cơ mất an toàn của hệ thống thông tin
+Tấn công vào hệ thống thông tin 
+Giải pháp đảm bảo An toàn và Bảo mật cho HTTT
+AT và BM thông tin trong lĩnh vực KHMT và PTMP
+Yếu tố con người trong nhiệm vụ AT và BT thông tin
+Thảo luận
+
+
+--- SLIDE 4 ---
+1.1. Một số khái niệm và Thuật ngữ liên quan
+An toàn thông tin (Information Safety) và 
+    Bảo mật thông tin (Information Security)
+Hệ thống thông tin (Information Systems)
+C.I.A (Confidentiality – Integrity – Availability) và 
+    A.A.A (Authentication – Authorization – Accounting)
+Xác thực (Authentication) và Chống chối bỏ (Non-repudiation)
+Quyền truy cập (Access Rights/Access Privileges) và 
+    Điều khiển truy cập (Accees Control)
+Lỗ hổng bảo mật (Security vulnerabilities) và 
+    Khai thác lỗ hổng bảo mật (Exploiting security vulnerabilities)
+
+
+--- SLIDE 5 ---
+1.1. Một số khái niệm và Thuật ngữ liên quan
+a. An toàn thông tin (Information Safety)
+Đảm bảo thông tin không bị hư hỏng, mất mát, gián đoạn, dù là do lỗi kỹ thuật, sự cố tự nhiên hay do con người.
+Mục tiêu: Duy trì sự toàn vẹn, khả dụng, và chính xác của thông tin trong suốt vòng đời.
+Ví dụ:
+Sao lưu dữ liệu định kỳ để tránh mất mát khi hệ thống hỏng.
+Hệ thống điện dự phòng (UPS) để đảm bảo máy chủ luôn hoạt động.
+Cơ chế chống lỗi (fault-tolerance) trong hệ thống phân tán.
+Có thể coi Information Safety là phòng ngừa, giảm thiểu rủi ro và đảm bảo an toàn vận hành cho thông tin.
+
+
+================================================================================
+FILE: AT-BM-TT_2 (2).pptx
+================================================================================
+
+
+--- SLIDE 1 ---
+An toàn và Bảo mật thông tin
+Giảng viên: Nguyễn Kim Tuấn
+Khoa Hệ thống thông tin
+Trường CNTT Phenikaa – Đại học Phenikaa
+
+
+--- SLIDE 2 ---
+AN TOÀN VÀ BẢO MẬT THÔNG TIN CSE703004-1-1-25 (N04 & N06)
+Bài 1: Tổng quan về An toàn và Bảo mật thông tin
+Bài 2: Mô hình và chính sách Bảo mật thông tin
+Bài 3.1: Mật mã ứng dụng trong AT-BM thông tin (P1)
+Bài 3.2: Mật mã ứng dụng trong AT-BM thông tin (P2)
+Bài 4: Hàm băm và Chữ ký số
+Bài 5: Kiểm soát truy cập và Xác thực
+Bài 6: Đánh giá và Quản lý rủi ro bảo mật
+Bài 7: Xu hướng mới trong AT và BM thông tin
+Bài 8: Những vấn đề pháp lý liên quan đến ATTT
+
+
+--- SLIDE 3 ---
+BÀI 2: MÔ HÌNH VÀ CHÍNH SÁCH BẢO MẬT TT
+Khái niệm về Mô hình và Chính sách bảo mật TT
+Các nguyên tắc bảo mật thông tin
+Mô hình bảo mật thông tin
+Chính sách bảo mật thông tin
+Quy trình xây dựng chính sách bảo mật TT
+Xem xét một số trường hợp thực tế
+
+
+--- SLIDE 4 ---
+2.1. Khái niệm về Mô hình và Chính sách bảo mật TT
+Mô hình bảo mật thông tin: 
+Là cách thức trừu tượng hóa, mô tả các yêu cầu, quy tắc, phương pháp để bảo vệ thông tin và hệ thống Công nghệ thông tin.
+Đặc trưng: Lý thuyết, khuôn khổ trừu tượng đưa ra nguyên tắc, quy tắc để kiểm soát truy cập, bảo mật dữ liệu.
+Chính sách bảo mật thông tin: 
+Là tập hợp các quy định, quy tắc và hướng dẫn nhằm đảm bảo an toàn thông tin trong tổ chức. Đây là “khung pháp lý” nội bộ cho việc thực hiện an toàn bảo mật.
+Đặc trưng: Quy định cụ thể được tổ chức ban hành để áp dụng vào thực tế, dựa trên các nguyên tắc từ mô hình.
+
+
+--- SLIDE 5 ---
+Mối quan hệ
+Mô hình là nền tảng lý thuyết: Cung cấp cơ sở để thiết kế và xây dựng các cơ chế kiểm soát an ninh.
+Chính sách là ứng dụng thực tế: Cụ thể hóa mô hình thành quy định, quy trình áp dụng cho tổ chức.
+Có thể nói khác:
+Mô hình giống như “bản thiết kế”.
+Chính sách giống như “bản nội quy” dựa trên bản thiết kế đó để thực thi trong đời sống.
+2.1. Khái niệm về Mô hình và Chính sách bảo mật TT
+
+
+================================================================================
+FILE: AT-BM-TT_3_1.pptx
+================================================================================
+
+
+--- SLIDE 1 ---
+An toàn và Bảo mật thông tin
+Giảng viên: Nguyễn Kim Tuấn
+Khoa Hệ thống thông tin
+Trường CNTT Phenikaa – Đại học Phenikaa
+
+
+--- SLIDE 2 ---
+AN TOÀN VÀ BẢO MẬT THÔNG TIN CSE703004-1-1-25 (N04 & N06)
+Bài 1: Tổng quan về An toàn và Bảo mật thông tin
+Bài 2: Mô hình và chính sách Bảo mật thông tin
+Bài 3.1: Mật mã ứng dụng trong AT-BM thông tin (P1)
+Bài 3.2: Mật mã ứng dụng trong AT-BM thông tin (P2)
+Bài 4: Hàm băm và Chữ ký số
+Bài 5: Kiểm soát truy cập và Xác thực
+Bài 6: Đánh giá và Quản lý rủi ro bảo mật
+Bài 7: Xu hướng mới trong AT và BM thông tin
+Bài 8: Những vấn đề pháp lý liên quan đến ATTT
+
+
+--- SLIDE 3 ---
+BÀI 3.1: MẬT MÃ ỨNG DỤNG TRONG AT-BM TT (P1)
+Khái niệm cơ bản về Mật mã học
+Phân loại Hệ mật mã
+Mật mã đối xứng (Symmetric Encryption)
+Mật mã bất đối xứng (Asymmetric Encryption)
+Ứng dụng của mật mã trong AT-BM thông tin
+Một số ví dụ thực tế
+Thảo luận
+
+
+--- SLIDE 4 ---
+3.1.1. Khái niệm cơ bản về Mật mã học
+1. Định nghĩa Mật mã học
+Mật mã học (Cryptography) là ngành khoa học nghiên cứu các phương pháp biến đổi thông tin, từ dạng dữ liệu gốc đọc được (plaintext), thành một dạng khó đọc hiểu được (ciphertext), nhằm bảo vệ dữ liệu khỏi sự truy cập trái phép. Chỉ những người sở hữu khóa bí mật phù hợp mới có khả năng khôi phục dữ liệu gốc.
+Ví dụ:
+Văn bản gốc (plaintext): HELLO
+Sau khi mã hóa bằng Caesar Cipher (dịch +3): KHOOR
+Người không có khóa giải mã sẽ khó hiểu được nội dung đã mã hoá.
+
+
+--- SLIDE 5 ---
+3.1.1. Khái niệm cơ bản về Mật mã học
+2. Thuật toán Mã hoá và Thuật toán giải mã
+a. Thuật toán Mã hoá (Encryption Algorithm)
+Là thuật toán biến đổi bản rõ (plaintext) thành bản mã (ciphertext), bằng cách sử dụng một khóa mã hoá. Khoá (key) này có thể là khoá bí mật hoặc khóa công khai.
+Đặc điểm:
+Đầu vào: Bản rõ M và khóa mã hóa Ke​.
+Đầu ra: Bản mã C.
+Công thức tổng quát:
+C = EKe(M) 
+Mục đích: Làm cho dữ liệu trở nên khó hiểu đối với người không có khóa hợp lệ.
+
+
+================================================================================
+FILE: AT-BM-TT_3_2.pptx
+================================================================================
+
+
+--- SLIDE 1 ---
+An toàn và Bảo mật thông tin
+Giảng viên: Nguyễn Kim Tuấn
+Khoa Hệ thống thông tin
+Trường CNTT Phenikaa – Đại học Phenikaa
+
+
+--- SLIDE 2 ---
+AN TOÀN VÀ BẢO MẬT THÔNG TIN CSE703004-1-1-25 (N04 & N06)
+Bài 1: Tổng quan về An toàn và Bảo mật thông tin
+Bài 2: Mô hình và chính sách Bảo mật thông tin
+Bài 3.1: Mật mã ứng dụng trong AT-BM thông tin (P1)
+Bài 3.2: Mật mã ứng dụng trong AT-BM thông tin (P2)
+Bài 4: Hàm băm và Chữ ký số
+Bài 5: Kiểm soát truy cập và Xác thực
+Bài 6: Đánh giá và Quản lý rủi ro bảo mật
+Bài 7: Xu hướng mới trong AT và BM thông tin
+Bài 8: Những vấn đề pháp lý liên quan đến ATTT
+
+
+--- SLIDE 3 ---
+BÀI 3.2: MẬT MÃ ỨNG DỤNG TRONG AT-BM TT (P2)
+Giao thức xác thực dựa trên cơ sở mật mã học 
+Kiểm soát truy cập dựa trên cơ sở mật mã học
+Quản lý khóa và Hạ tầng khóa công khai
+Ứng dụng của mật mã trong môi trường thực tế
+Ứng dụng của mật mã trong lập trình an toàn
+Một số dạng tấn công vào hệ mật mã
+Thách thức & xu hướng phát triển
+Thảo luận
+
+
+--- SLIDE 4 ---
+3.2.1. Giao thức xác thực dựa trên cơ sở mật mã học
+1. Giao thức xác thực dựa trên cơ sở mật mã học
+Xác thực (Authentication) là quá trình kiểm chứng danh tính của một thực thể (người dùng, thiết bị, hệ thống).
+Trong AT – BM thông tin, các g/thức xác thực thường dựa trên cơ sở mật mã học để đảm bảo tính an toàn, chống giả mạo, chống nghe lén.
+Các dạng xác thực: 
+Xác thực một chiều (One-way Authentication): Chỉ một bên xác thực danh tính bên kia; Ví dụ: Người dùng đăng nhập vào hệ thống bằng mật khẩu, hệ thống xác thực người dùng.
+Xác thực hai chiều (Mutual Authentication): Hai bên cùng xác thực lẫn nhau; Ví dụ: Trong SSL/TLS handshake, trình duyệt xác thực máy chủ qua chứng chỉ số và ngược lại máy chủ có thể yêu cầu chứng chỉ khách hàng.
+
+
+--- SLIDE 5 ---
+3.2.1. Giao thức xác thực dựa trên cơ sở mật mã học
+2. Các giao thức tiêu biểu
+a. Kerberos:
+Dùng trong môi trường mạng doanh nghiệp (Windows Domain, Single Sign-On).
+Dựa trên Key Distribution Center (KDC) gồm Authentication Server (AS) và Ticket Granting Server (TGS).
+Người dùng đăng nhập một lần (single login), sau đó nhận "ticket" để truy cập nhiều dịch vụ khác nhau mà không cần nhập mật khẩu lại.
+
+
+================================================================================
+FILE: AT-BM-TT_4 (1).pptx
+================================================================================
+
+
+--- SLIDE 1 ---
+An toàn và Bảo mật thông tin
+Giảng viên: Nguyễn Kim Tuấn
+Khoa Hệ thống thông tin
+Trường CNTT Phenikaa – Đại học Phenikaa
+
+
+--- SLIDE 2 ---
+AN TOÀN VÀ BẢO MẬT THÔNG TIN CSE703004-1-1-25 (N04 & N06)
+Bài 1: Tổng quan về An toàn và Bảo mật thông tin
+Bài 2: Mô hình và chính sách Bảo mật thông tin
+Bài 3.1: Mật mã ứng dụng trong AT-BM thông tin (P1)
+Bài 3.2: Mật mã ứng dụng trong AT-BM thông tin (P2)
+Bài 4: Hàm băm và Chữ ký số
+Bài 5: Kiểm soát truy cập và Xác thực
+Bài 6: Đánh giá và Quản lý rủi ro bảo mật
+Bài 7: Xu hướng mới trong AT và BM thông tin
+Bài 8: Những vấn đề pháp lý liên quan đến ATTT
+
+
+--- SLIDE 3 ---
+BÀI 4: HÀM BĂM VÀ CHỮ KÝ SỐ
+Hàm băm (Hash Function) và ứng dụng
+Một số hàm băm phổ biến
+Chữ ký số (Digital Signature) và ứng dụng
+Một số chuẩn chữ ký số
+Ứng dụng của Hàm băm và Chữ ký số
+Tấn công vào Hàm băm và chữ ký số
+Thảo luận
+
+
+--- SLIDE 4 ---
+4.1. Hàm băm (Hash Function) và ứng dụng
+Hàm băm là một thuật toán toán học, nhận đầu vào (dữ liệu có độ dài bất kỳ) và tạo ra đầu ra (hash value, digest) có độ dài cố định;  
+Kết quả băm thường là một chuỗi ký tự dạng hexadecimal; 
+Hàm băm được coi là "dấu vân tay số" của dữ liệu.
+1. Đặc tính quan trọng của hàm băm
+Xác định (Deterministic): Cùng một dữ liệu đầu vào, luôn cho ra một kết quả băm giống nhau;
+Khó đảo ngược (One-way); Không va chạm (Collision resistant);
+Nhạy cảm (Avalanche effect); 
+Tốc độ xử lý cao: Tính toán nhanh ngay cả với dữ liệu lớn.
+
+
+--- SLIDE 5 ---
+4.1. Hàm băm (Hash Function) và ứng dụng
+2. Ứng dụng của hàm băm trong ATTT
+a. Kiểm tra toàn vẹn dữ liệu:
+So sánh hash trước và sau khi truyền/ lưu trữ để phát hiện dữ liệu bị thay đổi.
+Ví dụ: kiểm tra file tải về bằng cách so sánh với mã SHA-256 được nhà phát triển cung cấp.
+b. Lưu trữ mật khẩu:
+Mật khẩu của người dùng không lưu dạng "clear text" mà lưu dưới dạng hash (kết hợp salt để chống rainbow table attack).
+Khi đăng nhập, hệ thống băm mật khẩu nhập vào và so khớp với giá trị hash đã lưu trữ.
+
+
+================================================================================
+FILE: AT-BM-TT_5 (1).pptx
+================================================================================
+
+
+--- SLIDE 1 ---
+An toàn và Bảo mật thông tin
+Giảng viên: Nguyễn Kim Tuấn
+Khoa Hệ thống thông tin
+Trường CNTT Phenikaa – Đại học Phenikaa
+
+
+--- SLIDE 2 ---
+AN TOÀN VÀ BẢO MẬT THÔNG TIN CSE703004-1-1-25 (N04 & N06)
+Bài 1: Tổng quan về An toàn và Bảo mật thông tin
+Bài 2: Mô hình và chính sách Bảo mật thông tin
+Bài 3.1: Mật mã ứng dụng trong AT-BM thông tin (P1)
+Bài 3.2: Mật mã ứng dụng trong AT-BM thông tin (P2)
+Bài 4: Hàm băm và Chữ ký số
+Bài 5: Kiểm soát truy cập và Xác thực
+Bài 6: Đánh giá và Quản lý rủi ro bảo mật
+Bài 7: Xu hướng mới trong AT và BM thông tin
+Bài 8: Những vấn đề pháp lý liên quan đến ATTT
+
+
+--- SLIDE 3 ---
+BÀI 5: KIỂM SOÁT TRUY CẬP VÀ XÁC THỰC
+Khái niệm cơ bản
+Các mô hình kiểm soát truy cập
+Các phương thức xác thực phổ biến
+Kiểm soát truy cập trong Hệ thống thông tin
+Công cụ & Công nghệ hỗ trợ
+Nguy cơ & Thách thức
+Thảo luận
+
+
+--- SLIDE 4 ---
+5.1. Khái niệm cơ bản
+1. Kiểm soát truy cập (Access Control)
+Kiểm soát truy cập là tập hợp các chính sách, quy trình và cơ chế kỹ thuật nhằm đảm bảo rằng chỉ những đối tượng (người dùng, thiết bị, hệ thống) đã được cho phép mới có thể truy cập tài nguyên (dữ liệu, ứng dụng, hệ thống).
+Mục tiêu:
+Bảo vệ tài nguyên khỏi truy cập trái phép.
+Đảm bảo tính bí mật, toàn vẹn và sẵn sàng (CIA).
+Ví dụ: Một nhân viên bình thường không được phép truy cập vào dữ liệu lương của phòng nhân sự.
+
+
+--- SLIDE 5 ---
+5.1. Khái niệm cơ bản
+2. Xác thực (Authentication)
+Quá trình kiểm tra, xác minh danh tính của người dùng hoặc hệ thống, nhằm đảm bảo họ đúng là người/hệ thống mà họ khai báo.
+Cách thức thực hiện (yếu tố xác thực):
+Something you know (thông tin bạn biết): Mật khẩu, PIN.
+Something you have (vật bạn sở hữu): Thẻ thông minh, token, điện thoại.
+Something you are (thuộc tính sinh học): Vân tay, khuôn mặt, giọng nói.
+Ví dụ: Nhập mật khẩu để đăng nhập vào tài khoản email.
+
+
+================================================================================
+FILE: AT-BM-TT_6.pptx
+================================================================================
+
+
+--- SLIDE 1 ---
+An toàn và Bảo mật thông tin
+Giảng viên: Nguyễn Kim Tuấn
+Khoa Hệ thống thông tin
+Trường CNTT Phenikaa – Đại học Phenikaa
+
+
+--- SLIDE 2 ---
+AN TOÀN VÀ BẢO MẬT THÔNG TIN CSE703004-1-1-25 (N04 & N06)
+Bài 1: Tổng quan về An toàn và Bảo mật thông tin
+Bài 2: Mô hình và chính sách Bảo mật thông tin
+Bài 3.1: Mật mã ứng dụng trong AT-BM thông tin (P1)
+Bài 3.2: Mật mã ứng dụng trong AT-BM thông tin (P2)
+Bài 4: Hàm băm và Chữ ký số
+Bài 5: Kiểm soát truy cập và Xác thực
+Bài 6: Đánh giá và Quản lý rủi ro bảo mật
+Bài 7: Xu hướng mới trong AT và BM thông tin
+Bài 8: Những vấn đề pháp lý liên quan đến ATTT
+
+
+--- SLIDE 3 ---
+BÀI 6: ĐÁNH GIÁ VÀ QUẢN LÝ RỦI RO BẢO MẬT
+Quan hệ giữ Rủi ro bảo mật và Lỗ hổng bảo mật
+Các loại rủi ro bảo mật thường gặp
+Quy trình đánh giá rủi ro bảo mật
+Các phương pháp quản lý rủi ro bảo mật
+Công cụ & Chuẩn hỗ trợ
+Thực tiễn & Thách thức
+Kết luận & Thảo luận
+
+
+--- SLIDE 4 ---
+6.1. Rủi ro bảo mật và Lỗ hổng bảo mật
+1. Khái niệm
+Rủi ro bảo mật thông tin (Information Security Risk) là khả năng xảy ra một sự cố hoặc hành vi khai thác lỗ hổng (vulnerability) bởi một mối đe dọa (threat), gây ra tác động (impact) tiêu cực đến tính bảo mật (confidentiality), toàn vẹn (integrity), và sẵn sàng (availability) của hệ thống thông tin.
+Nói cách khác, rủi ro bảo mật là khả năng tổn thất khi mối đe dọa gặp đúng lỗ hổng trong hệ thống.
+
+
+--- SLIDE 5 ---
+6.1. Rủi ro bảo mật và Lỗ hổng bảo mật
+2. Công thức:
+Rủi ro = Mối đe doạ x Lỗ hổng x Tác dộng
+Mối đe dọa (Threat): Tác nhân hoặc sự kiện có khả năng gây hại đến hệ thống (ví dụ: hacker, malware, thiên tai).
+Lỗ hổng (Vulnerability): Điểm yếu trong hệ thống, phần mềm, con người, hoặc quy trình có thể bị khai thác.
+Tác động (Impact): Hậu quả hoặc mức độ thiệt hại nếu sự cố xảy ra (mất dữ liệu, gián đoạn dịch vụ, tổn thất tài chính, ảnh hưởng uy tín).
+
+
+================================================================================
+FILE: AT-BM-TT_7 (1).pptx
+================================================================================
+
+
+--- SLIDE 1 ---
+An toàn và Bảo mật thông tin
+Giảng viên: Nguyễn Kim Tuấn
+Khoa Hệ thống thông tin
+Trường CNTT Phenikaa – Đại học Phenikaa
+
+
+--- SLIDE 2 ---
+AN TOÀN VÀ BẢO MẬT THÔNG TIN CSE703004-1-1-25 (N04 & N06)
+Bài 1: Tổng quan về An toàn và Bảo mật thông tin
+Bài 2: Mô hình và chính sách Bảo mật thông tin
+Bài 3.1: Mật mã ứng dụng trong AT-BM thông tin (P1)
+Bài 3.2: Mật mã ứng dụng trong AT-BM thông tin (P2)
+Bài 4: Hàm băm và Chữ ký số
+Bài 5: Kiểm soát truy cập và Xác thực
+Bài 6: Đánh giá và Quản lý rủi ro bảo mật
+Bài 7: Xu hướng mới trong AT và BM thông tin
+Bài 8: Những vấn đề pháp lý liên quan đến ATTT
+
+
+--- SLIDE 3 ---
+BÀI 7: XU HƯỚNG MỚI TRONG AT & BM THÔNG TIN
+An toàn và bảo mật dựa trên AI & ML
+Zero Trust Security
+Cloud Security (Bảo mật trong môi trường ĐTĐM)
+IoT Security (Bảo mật trong môi trường IoT)
+Blockchain trong AT & BM thông tin
+Quản lý Danh tính và Truy cập (IAM) 
+Bảo mật dữ liệu & quyền riêng tư
+Phòng thủ chủ động trên không gian mạng
+
+
+--- SLIDE 4 ---
+7.1. An toàn và bảo mật dựa trên AI & ML
+1. Vai trò của AI & ML trong AT & BM thông tin
+Trí tuệ nhân tạo (AI) và Học máy (Machine Learning – ML) ngày càng được ứng dụng rộng rãi trong lĩnh vực ATTT.
+Trước đây, hệ thống bảo mật thường dựa trên chữ ký (signature-based) để nhận diện tấn công. Tuy nhiên, cách này không còn hiệu quả trước các mối đe dọa mới, chưa có mẫu (zero-day, APT, ransomware biến thể).
+AI/ML cho phép học từ dữ liệu hành vi, phát hiện bất thường, dự đoán mối đe dọa tiềm ẩn trước khi chúng gây thiệt hại.
+
+
+--- SLIDE 5 ---
+7.1. An toàn và bảo mật dựa trên AI & ML
+2. Ứng dụng AI/ML trong ATTT
+Phát hiện xâm nhập (IDS/IPS nâng cao):ML được dùng để phân tích lưu lượng mạng, nhận diện hành vi bất thường thay vì chỉ so khớp chữ ký.
+Phát hiện malware mới:Các mô hình AI phân tích đặc điểm mã độc (code, hành vi runtime) để nhận dạng ngay cả khi chưa có mẫu chữ ký.
+Giám sát hành vi người dùng (User Behavior Analytics – UBA):Hệ thống học thói quen truy cập, đăng nhập của người dùng → cảnh báo khi có hành vi bất thường (ví dụ: đăng nhập lúc 3h sáng từ quốc gia lạ).
+
+
+================================================================================
+FILE: AT-BM-TT_8.pptx
+================================================================================
+
+
+--- SLIDE 1 ---
+An toàn và Bảo mật thông tin
+Giảng viên: Nguyễn Kim Tuấn
+Khoa Hệ thống thông tin
+Trường CNTT Phenikaa – Đại học Phenikaa
+
+
+--- SLIDE 2 ---
+AN TOÀN VÀ BẢO MẬT THÔNG TIN CSE703004-1-1-25 (N04 & N06)
+Bài 1: Tổng quan về An toàn và Bảo mật thông tin
+Bài 2: Mô hình và chính sách Bảo mật thông tin
+Bài 3.1: Mật mã ứng dụng trong AT-BM thông tin (P1)
+Bài 3.2: Mật mã ứng dụng trong AT-BM thông tin (P2)
+Bài 4: Hàm băm và Chữ ký số
+Bài 5: Kiểm soát truy cập và Xác thực
+Bài 6: Đánh giá và Quản lý rủi ro bảo mật
+Bài 7: Xu hướng mới trong AT và BM thông tin
+Bài 8: Những vấn đề pháp lý liên quan đến ATTT
+
+
+--- SLIDE 3 ---
+BÀI 8: NHỮNG VẤN ĐỀ PHÁP LÝ LIÊN QUAN ATTT
+Khái quát về tính pháp lý trong ATTT
+Các quy định từ pháp luật quốc tế về ATTT
+Các quy định của pháp luật Việt Nam về ATTT
+Các vấn đề pháp lý về ATTT thường gặp 
+Tình huống thực tế
+Xu hướng và thách thức
+Kết luận & Thảo luận
+
+
+--- SLIDE 4 ---
+BÀI 8: NHỮNG VẤN ĐỀ PHÁP LÝ LIÊN QUAN ATTT
+
+
+--- SLIDE 5 ---
+8.1. Khái quát về tính pháp lý trong ATTT
+1. Vai trò của pháp lý trong ATTT
+Bảo vệ quyền và lợi ích hợp pháp: Đảm bảo quyền riêng tư, bảo vệ dữ liệu cá nhân và thông tin nhạy cảm.
+Răn đe và xử lý vi phạm: Đặt ra chế tài cho các hành vi tấn công mạng, lừa đảo, phát tán mã độc.
+Định hướng phát triển công nghệ: Khuyến khích ứng dụng ATTT đúng chuẩn, phù hợp với luật pháp.
+Hợp tác quốc tế: Tạo cơ sở cho việc phối hợp, điều tra và truy tố tội phạm xuyên biên giới.
+
